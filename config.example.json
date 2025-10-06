@@ -1,0 +1,107 @@
+{
+  "school_name": "Example_School_123",
+  "code": "REPLACE_WITH_YOUR_ACCESS_CODE",
+  "MS": 83,
+  "ZS": 70,
+  "SD": 52,
+  "dvpp_topics": {
+    "vzdělávání_MŠ_1_I_4": [
+      "cizí jazyky/komunikace v cizím jazyce",
+      "inkluze",
+      "formativní hodnocení",
+      "řízení organizace, leadership a řízení pedagogického procesu"
+    ],
+    "vzdělávání_ZŠ_1_II_7": [
+      "formativní hodnocení"
+    ],
+    "vzdělávání_ŠD_ŠK_1_V_1": [
+      "inkluze"
+    ]
+  },
+  "sdp_zzor": {
+    "1.I/6 Inovativní vzdělávání dětí v MŠ": {
+      "čtenářská pre/gramotnost": {
+        "2022-2023": 25,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      },
+      "matematická pre/gramotnost": {
+        "2022-2023": 25,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      },
+      "inkluze včetně primární prevence": {
+        "2022-2023": 22,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      },
+      "přírodovědné a technické vzdělávání": {
+        "2022-2023": 19,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      },
+      "evvo a vzdělávání pro udržitelný rozvoj": {
+        "2022-2023": 25,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      },
+      "vzdělávání s využitím nových technologií": {
+        "2022-2023": 17,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      },
+      "kulturní povědomí a vyjádření": {
+        "2022-2023": 24,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      }
+    },
+    "1.II/9 Inovativní vzdělávání žáků v ZŠ": {
+      "čtenářská pre/gramotnost": {
+        "2022-2023": 9,
+        "2023-2024": 19,
+        "2024-2025": 15,
+        "2025-2026": 0
+      },
+      "umělecká gramotnost": {
+        "2022-2023": 9,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      },
+      "vzdělávání s využitím nových technologií": {
+        "2022-2023": 9,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      },
+      "kulturní povědomí a vyjádření": {
+        "2022-2023": 9,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      }
+    },
+    "1.V/3 Inovativní vzdělávání účastníků zájmového vzdělávání v ŠD/ŠK": {
+      "čtenářská pre/gramotnost": {
+        "2022-2023": 9,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      },
+      "umělecká gramotnost": {
+        "2022-2023": 5,
+        "2023-2024": 0,
+        "2024-2025": 0,
+        "2025-2026": 0
+      }
+    }
+  }
+}

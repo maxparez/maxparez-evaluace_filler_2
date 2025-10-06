@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "chrome-devtools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "chrome-devtools-mcp@latest",
+        "--isolated",
+        "--headless",
+        "--executablePath=/tmp/chrome-wrapper.sh"
+      ],
+      "env": {
+        "DEBUG": "*"
+      }
+    }
+  }
+}

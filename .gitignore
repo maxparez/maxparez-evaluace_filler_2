@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# TypeScript build cache
+*.tsbuildinfo
+.cache/
+
+# Test data and screenshots
+test_data/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.log
+
+# Playwright browsers and cache
+.playwright/
+playwright-report/
+test-results/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Error screenshots
+error-*.png
+
+# Temporary files
+*.tmp
+tmp/
+temp/
+
+# Documentation working files
+*.md~
+Snímek*
+
+# Logs
+*.log
+logs/
+full_test_log.txt
+otice_complete_run_*.log
